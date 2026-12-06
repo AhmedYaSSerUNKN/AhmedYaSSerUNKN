@@ -19,4 +19,4 @@ I work with **Python, machine learning, NLP, and generative AI**—including RAG
 
 ## Let's Connect
 
-I'm interested in AI engineering, machine learning, and NLP opportunities. Explore my projects here on [GitHub](https://github.com/AhmedYaSSerUNKN), or connect with me on LinkedIn.
+I'm interested in AI engineering, machine learning, and NLP opportunities. Explore my projects here on [GitHub](https://github.com/AhmedYaSSerUNKN), or connect with me on [LinkedIn](https://www.linkedin.com/in/ahmed-belaih-6667962a2/)
