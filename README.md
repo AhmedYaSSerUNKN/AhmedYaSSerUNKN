@@ -2,7 +2,7 @@
 
 **AI & Machine Learning Developer** building practical tools that help people find answers, understand information, and make better predictions.
 
-I work with **Python, machine learning, NLP, and generative AI**—including RAG applications that answer questions using documents. I enjoy turning complex ideas into useful, easy-to-use software.
+I work with **Python, machine learning, NLP, and generative AI**—including RAG applications . I enjoy turning complex ideas into useful, easy-to-use software.
 
 ## Featured Projects
 
