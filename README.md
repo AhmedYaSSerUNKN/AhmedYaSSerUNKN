@@ -1,58 +1,22 @@
 # 👋 Hi, I'm Ahmed Yasser Belaih
 
-I’m a developer passionate about Artificial Intelligence, Machine Learning, Natural Language Processing, and intelligent software systems. I build projects that turn data, language, and documents into practical AI solutions.
+**AI & Machine Learning Developer** building practical tools that help people find answers, understand information, and make better predictions.
 
-## 🚀 What I'm Working On
+I work with **Python, machine learning, NLP, and generative AI**—including RAG applications that answer questions using documents. I enjoy turning complex ideas into useful, easy-to-use software.
 
-- 🧠 Building Retrieval-Augmented Generation (RAG) applications with local and hosted LLMs
-- 🤖 Developing AI-powered assistants for documents and educational materials
-- 📊 Creating machine learning platforms for prediction and data analysis
-- 💬 Exploring NLP, sentiment analysis, intent detection, and customer-support automation
-- 🛢️ Applying machine learning to real-world engineering problems, including oil-production forecasting
+## Featured Projects
 
-## 🌟 Featured Projects
+- **RAG Document Assistant** — Ask questions about your documents and get answers grounded in their content.
+- **AI Teaching Assistant** — Get lecture explanations, study notes, quizzes, and source-backed answers.
+- **E-commerce Support Chatbot** — Understands customer messages and routes questions to relevant support responses.
+- **PETROCAST** — Uses machine learning to forecast oil-well productivity.
 
-### RAG-Powered Document Assistant
-Full-stack RAG application using FastAPI, Streamlit, Chroma, and Ollama.
+## Skills & Tools
 
-### E-commerce Support Chatbot
-End-to-end NLP pipeline for language detection, sentiment analysis, intent routing, and retrieval-based customer support.
+**AI/ML:** Machine learning, deep learning, neural networks, NLP, computer vision, model evaluation  
+**Technologies:** Python, TensorFlow, PyTorch, Hugging Face, LangChain, FastAPI, Streamlit, Docker, Git  
+**Data & RAG:** Pandas, NumPy, FAISS, Chroma, Ollama
 
-### AI Teaching Assistant
-An intelligent lecture assistant with RAG-based answers, study notes, quizzes, and source citations.
+## Let's Connect
 
-### PETROCAST
-A Streamlit platform for forecasting oil-well productivity using multiple machine learning models.
-
-## 🛠️ Tools & Technologies
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### AI and Machine Learning
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
-Neural networks · Deep learning · Computer vision · Natural language processing (NLP) · Model training and evaluation · Data preprocessing · Feature engineering
-
-### RAG, LLMs and APIs
-
-LangChain · Hugging Face · Ollama · Groq · Sentence Transformers · FAISS · Chroma · PyMuPDF
-
-### Data and Visualization
-
-Pandas · NumPy · Matplotlib · Seaborn · SHAP
-
-### Backend, Applications and Deployment
-
-FastAPI · Streamlit · Docker · Git
-
-## 📫 Reach Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/)
-- 🐙 [GitHub](https://github.com/AhmedYaSSerUNKN)
-
-## 🤝 Let's Connect
-
-I'm interested in AI engineering, machine learning, NLP, RAG systems, and collaborative software projects. Feel free to connect or explore my repositories.
+I'm interested in AI engineering, machine learning, and NLP opportunities. Explore my projects here on [GitHub](https://github.com/AhmedYaSSerUNKN), or connect with me on LinkedIn.
