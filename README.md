@@ -32,19 +32,21 @@ A Streamlit platform for forecasting oil-well productivity using multiple machin
 
 ### AI and Machine Learning
 
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
-### RAG and APIs
+Neural networks · Deep learning · Computer vision · Natural language processing (NLP) · Model training and evaluation · Data preprocessing · Feature engineering
 
-LangChain · FastAPI · Ollama · Groq · Sentence Transformers · FAISS · Chroma · PyMuPDF
+### RAG, LLMs and APIs
+
+LangChain · Hugging Face · Ollama · Groq · Sentence Transformers · FAISS · Chroma · PyMuPDF
 
 ### Data and Visualization
 
-Pandas · NumPy · Matplotlib · Seaborn · SHAP · Jupyter Notebook
+Pandas · NumPy · Matplotlib · Seaborn · SHAP
 
-### Applications and Deployment
+### Backend, Applications and Deployment
 
-Streamlit · Docker · Git · GitHub · Google Colab
+FastAPI · Streamlit · Docker · Git
 
 ## 📫 Reach Me
 
